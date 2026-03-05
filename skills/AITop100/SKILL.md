@@ -1,9 +1,9 @@
 ---
-name: opentwitter-daily-brief
+name: aitop100
 description: Fetch tweets from up to 100 X users via opentwitter-mcp compatible APIs, filter the last 24 hours, summarize with an LLM, and send a daily brief to a Feishu bot webhook. Use when Codex needs repeatable social monitoring, daily intelligence reports, OpenTwitter data collection troubleshooting, or Feishu briefing delivery.
 ---
 
-# OpenTwitter Daily Brief
+# AITop100
 
 ## Overview
 

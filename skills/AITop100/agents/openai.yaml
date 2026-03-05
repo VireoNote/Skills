@@ -1,4 +1,4 @@
 interface:
-  display_name: "OpenTwitter Daily Brief"
+  display_name: "AITop100"
   short_description: "Generate daily briefs from 100 X users"
   default_prompt: "Fetch past 24h tweets from configured users, summarize with an LLM, and send a daily report to Feishu."
