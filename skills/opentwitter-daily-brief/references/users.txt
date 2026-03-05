@@ -1,0 +1,103 @@
+# Top-100 target users.
+# Format: @handle - Display Name - Description
+
+@karpathy - Andrej Karpathy - 前 Tesla AI 总监，OpenAI 创始成员，AI 顶级技术导师
+@sama - Sam Altman - OpenAI 首席执行官，全球 AI 浪潮核心推动者
+@ylecun - Yann LeCun - 前 Meta 首席 AI 科学家，图灵奖得主，深度学习三巨头
+@gdb - Greg Brockman - OpenAI 联合创始人兼总裁，顶级工程专家
+@OfficialLoganK - Logan Kilpatrick - 谷歌开发者关系主管，Gemini 生态核心推手
+@JeffDean - Jeff Dean - 谷歌首席科学家，Google Brain 创始人，分布式系统大神
+@demishassabis - Demis Hassabis - Google DeepMind 首席执行官，诺贝尔奖得主
+@elonmusk - Elon Musk - xAI 创始人，Tesla & SpaceX CEO，科技界流量中心
+@ilyasut - Ilya Sutskever - SSI 创始人，前 OpenAI 首席科学家，深度学习奠基人
+@OpenAI - OpenAI - OpenAI 官方账号，ChatGPT 与 Sora 母公司
+@miramurati - Mira Murati - 前 OpenAI CTO，ChatGPT 产品落地负责人
+@AndrewYNg - Andrew Ng - 吴恩达，Coursera 创始人，AI 教育泰斗
+@AnthropicAI - Anthropic - Anthropic 官方账号，Claude 模型开发者，专注 AI 安全
+@alexandr_wang - Alexandr Wang - Scale AI 创始人，数据标注帝国掌门人
+@AravSrinivas - Aravind Srinivas - Perplexity AI CEO，AI 搜索先锋
+@DrJimFan - Jim Fan - NVIDIA 机器人实验室主任，具身智能专家
+@levie - Aaron Levie - Box CEO，企业级 AI 应用观察家
+@steipete - Peter Steinberger - OpenClaw 创始人，本地 AI 智能体生态建设者
+@deedydas - Deedy Das - Menlo Ventures 合伙人，深度参与 Anthropic 投资
+@polynoamial - Noam Brown - OpenAI 研究员，o1 模型核心贡献者
+@jackclarkSF - Jack Clark - Anthropic 联合创始人，AI Index 联合主任
+@_akhaliq - AK - Hugging Face 成员，全球最快的 AI 论文摘要播报员
+@emollick - Ethan Mollick - 沃顿商学院教授，AI 商业应用与创新领域的顶级专家
+@alexalbert__ - Alex Albert - Anthropic 开发者关系，Claude 提示词专家
+@lulumeservey - Lulu Cheng Meservey - Rostra 创始人，资深传播官，专注 AI 品牌叙事
+@AIatMeta - AI at Meta - Meta AI 官方账号，Llama 开源模型发布源
+@ClementDelangue - Clem Delangue - Hugging Face CEO，开源社区领军人
+@sriramk - Sriram Krishnan - 前a16z 合伙人，白宫 AI 高级政策顾问，科技播客主持
+@romainhuet - Romain Huet - OpenAI 开发者体验主管，API 生态推手
+@AmandaAskell - Amanda Askell - Anthropic 首席哲学家，专注 AI 对齐与技术伦理研究
+@mustafasuleyman - Mustafa Suleyman - Microsoft AI CEO，DeepMind 联创
+@sundarpichai - Sundar Pichai - Google 和 Alphabet CEO，AI 转型掌门人
+@bcherny - Boris Cherny - Anthropic 工程师，Claude Code 开发者
+@goodside - Riley Goodside - Scale AI 提示词工程师，Prompt 宗师
+@EMostaque - Emad Mostaque - Stability AI 创始人，开源 AI 倡导者
+@hardmaru - Hardmaru - Sakana AI 联创，生成式艺术先驱
+@GoogleDeepMind - Google DeepMind - Google DeepMind 官方，AGI 探索的前沿阵地
+@ibab - Igor Babuschkin - xAI 联合创始人，前 DeepMind 研究员
+@OriolVinyalsML - Oriol Vinyals - DeepMind 研究副总裁，Gemini 联席负责人
+@DarioAmodei - Dario Amodei - Anthropic CEO，Claude 模型核心决策者
+@_sholtodouglas - Sholto Douglas - Anthropic 研究员，前 DeepMind RL 专家
+@zoink - Dylan Field - Figma CEO，设计工具 AI 化推手
+@drfeifei - Fei-Fei Li - 李飞飞，斯坦福教授，ImageNet 创作者，AI 视觉教母
+@soumithchintala - Soumith Chintala - PyTorch 之父，开源深度学习奠基人
+@jeremyphoward - Jeremy Howard - fast.ai 创始人，让深度学习不再神秘的教育家
+@mntruell - Michael Truell - Cursor CEO，AI 代码编辑器领军者
+@fchollet - François Chollet - Keras 作者，前 Google 资深研究员，Keras 和 ARC-AGI 的创建者
+@woj_zaremba - Wojciech Zaremba - OpenAI 联合创始人，核心研究员
+@tbpn - TBPN - The Big Post-Normal，深度科技播客，聚焦 AI 创投圈
+@claudeai - Claude - Claude 官方账号，Anthropic 旗下 AI 助手
+@paulg - Paul Graham - YC 创始人，初创企业教父
+@joannejang - Joanne Jang - OpenAI 模型行为负责人
+@Miles_Brundage - Miles Brundage - 前 OpenAI 政策研究主管
+@dylan522p - Dylan Patel - SemiAnalysis 创始人，AI 芯片与算力分析师
+@rowancheung - Rowan Cheung - The Rundown AI 创始人，AI 资讯大V
+@arthurmensch - Arthur Mensch - Mistral AI CEO，欧洲 AI 领军人物
+@karinanguyen_ - Karina Nguyen - Anthropic 产品专家，前 OpenAI 研究员
+@willdepue - Will Depue - OpenAI 应用研究员，Sora 团队成员
+@_jasonwei - Jason Wei - Meta 研究员，思维链 (CoT) 概念提出者
+@bradlightcap - Brad Lightcap - OpenAI COO，商业化负责人
+@erikbryn - Erik Brynjolfsson - 斯坦福 HAI 主任，数字经济学家
+@aidan_mclau - Aidan McLaughlin - OpenAI 研究科学家
+@MillionInt - Jerry Tworek - 前 OpenAI 强化学习副总裁
+@saranormous - Sarah Guo - Conviction 创始人，AI 赛道知名投资人
+@theo - Theo - T3.gg 创始人，知名全栈开发者与 YouTuber
+@SebastienBubeck - Sebastien Bubeck - OpenAI 研究员，曾任微软人工智能副总裁兼杰出科学家，前微软菲尔兹奖得主
+@BorisMPower - Boris Power - OpenAI 应用研究主管
+@goodfellow_ian - Ian Goodfellow - DeepMind 资深科学家，GANs 之父，深度学习经典教材作者
+@GavinSBaker - Gavin Baker - Atreides Management CIO，科技投资人
+@Teknium - Teknium - Nous Research 联合创始人，打造极致开源微调模型的专家
+@thsottiaux - Tibo - Tweet Hunter 创始人，AI 社交增长专家
+@TheRealAdamG - Adam.GPT - OpenAI 上市推广 (GTM) 主管
+@ShaneLegg - Shane Legg - Google DeepMind 首席 AGI 科学家 & 联合创始人
+@bobmcgrewai - Bob McGrew - 前 OpenAI 研究副总裁
+@shivon - Shivon Zilis - Neuralink 高管，AI 与生物智能研究者
+@npew - Peter Welinder - OpenAI 产品副总裁
+@eshear - Emmett Shear - 前 Twitch CEO，曾任 OpenAI 临时 CEO
+@btaylor - Bret Taylor - Sierra 联合创始人，OpenAI 董事会主席
+@jaltma - Jack Altman - Benchmark 合伙人，Alt 创始人
+@reidhoffman - Reid Hoffman - LinkedIn 创始人，Inflection AI 联创
+@tobi - Tobi Lütke - Shopify CEO，电商 AI 应用推手
+@lexfridman - Lex Fridman - 顶级播客主持，深度访谈 AI 巨头
+@natfriedman - Nat Friedman - 前 GitHub CEO，顶级 AI 投资人
+@gregisenberg - Greg Isenberg - Late Checkout CEO，AI 社区设计专家
+@mckaywrigley - Mckay Wrigley - AI 编程实战教程第一人，Takeoff AI 创始人
+@janleike - Jan Leike - Anthropic 对齐负责人，前 OpenAI 超级对齐核心
+@amasad - Amjad Masad - Replit CEO，AI 编程普及者
+@thedankoe - Dan Koe - 专注 AI 时代的深度工作与个人品牌
+@huggingface - Hugging Face - Hugging Face 官方，AI 领域的 GitHub，开源模型集散地
+@Suhail - Suhail Doshi - Mixpanel 创始人，顶级 AI 开发者工具投资人
+@mattshumer_ - Matt Shumer - HyperWrite CEO，专注 AI 写作与办公自动化
+@awilkinson - Andrew Wilkinson - Tiny 创始人，资深科技投资者
+@balajis - Balaji Srinivasan - 前 Coinbase CTO，网络国家概念提出者
+@vkhosla - Vinod Khosla - Khosla Ventures 创始人，OpenAI 早期投资人
+@simonw - Simon Willison - Django 框架联创，Datasette 作者
+@DavidSacks - David Sacks - Craft Ventures 创始人，AI 赛道资深投资人
+@Jason - Jason Calacanis - 著名天使投资人，All-In 播客主持人
+@BillGates - Bill Gates - 微软创始人，关注 AI 社会影响力
+@rileybrown - Riley Brown - AI 视频创作大神，推广新型 AI 创作工具
+@antonosika - Anton Osika - Lovable 创始人，GPT-4 自动编程领域的先行者
